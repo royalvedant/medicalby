@@ -13,7 +13,7 @@ echo "Navigating to frontend directory..."
 cd build-template/src/frontend
 
 echo "Installing dependencies..."
-npm i -g pnpm@latest
+npm i -g pnpm@latest --force
 pnpm install
 
 echo "Building project..."
